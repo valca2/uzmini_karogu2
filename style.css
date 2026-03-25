@@ -1,0 +1,24 @@
+body { 
+    background-color: #eef2f3; 
+    text-align: center; 
+    padding-top: 50px; 
+}
+
+#k { 
+    height: 120px; 
+    margin: 20px; 
+    border: 1px solid #ccc; /* Rāmītis ap karogu */
+}
+
+input { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+
+button { 
+    padding: 10px 20px; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+.zaļš { background-color: #28a745; }
+.zils { background-color: #007bff; }
